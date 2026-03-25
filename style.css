@@ -1,0 +1,12 @@
+body{
+    background-color: lightgray;
+}
+h1
+{
+    color: aquamarine;
+}
+p
+{
+    padding: 0;
+    text-align: center;
+}
